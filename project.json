@@ -1,0 +1,17 @@
+{
+  "number": 69,
+  "name": "java-onboarding-explorer",
+  "title": "Java Onboarding Explorer",
+  "niche": "employee onboarding checklist API",
+  "target_user": "HR teams",
+  "primary_skill": "Spring Boot",
+  "secondary_skills": "Explorer, validation, documentation, privacy-aware sample data",
+  "stack": "java",
+  "kind": "java",
+  "workflow": "search, filter, and inspect relationships in a domain dataset for employee onboarding checklist API.",
+  "input_data": "safe catalog or graph records",
+  "expected_output": "interactive explorer and selected detail",
+  "uniqueness": "Domain java-onboarding addresses employee onboarding checklist API; workflow explorer uses a different input and output from every other domain-workflow pair.",
+  "domain_index": 7,
+  "workflow_index": 9
+}
